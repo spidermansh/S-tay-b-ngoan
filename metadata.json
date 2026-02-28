@@ -1,0 +1,5 @@
+{
+  "name": "Sổ Tay Bé Ngoan",
+  "description": "Ứng dụng theo dõi và rèn luyện hành vi tốt cho trẻ em",
+  "requestFramePermissions": ["microphone", "camera"]
+}
